@@ -1,0 +1,77 @@
+.learning-container {
+  text-align: center;
+  background: linear-gradient(to bottom right, #e0f7fa, #f1f8e9);
+  min-height: 100vh;
+  padding: 2rem;
+  font-family: "Comic Sans MS", cursive, sans-serif;
+}
+
+h1 {
+  color: #004d40;
+  margin-bottom: 1rem;
+}
+
+.instruction {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  color: #2e7d32;
+}
+
+.blocks-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.block {
+  width: 120px;
+  height: 120px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  font-size: 1.1rem;
+  color: white;
+  font-weight: bold;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.block:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+.block.red {
+  background-color: #e57373;
+}
+
+.block.blue {
+  background-color: #64b5f6;
+}
+
+.block.yellow {
+  background-color: #fff176;
+  color: #000;
+}
+
+.block.green {
+  background-color: #81c784;
+}
+
+.emoji {
+  font-size: 2rem;
+}
+
+.label {
+  margin-top: 0.5rem;
+}
+
+.score {
+  margin-top: 2rem;
+  font-size: 1.3rem;
+  color: #1b5e20;
+}
